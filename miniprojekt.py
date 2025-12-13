@@ -1,6 +1,6 @@
 # %% [markdown]
 # # Analiza danych filmowych – Movie Industry Dataset  
-# **Autor:** [Kacper Krenzel i ChatGPT bo na codzień programuje w C# a python doprowadza mnie do nerwicy i nienawidzę go używać]  
+# **Autor:** [Kacper Krenzel i trochę GPT]  
 # **Źródło danych:** Movie Industry Dataset (IMDb scrape)  
 # **Format:** CSV  
 # **Opis:**  
